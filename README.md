@@ -1,103 +1,101 @@
-## Handson Ayelgum - Portfolio Website
+# Ayelgum Handson — Portfolio
 
-A modern, responsive portfolio website showcasing my expertise in **Web Development**, **Cyber Security**, and **Quality Assurance**. Built with React and designed with a focus on clean code, accessibility, and user experience.
+A portfolio showcasing dual expertise in **Software Development** and **IT Infrastructure & Cybersecurity**. Built with React, backed by real shipped projects and enterprise IT experience — not just coursework.
 
 ![React](https://img.shields.io/badge/React-19.2.0-61dafb?logo=react&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-success)
+![Deployed](https://img.shields.io/badge/Deployed-GitHub%20Pages-222?logo=github)
+![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 ---
 
 ## About This Project
 
-This portfolio demonstrates my unique approach to software development—bridging the gap between development, security, and quality assurance. As a student at the **University of Ghana**, I've built this site to showcase not just coding ability, but a comprehensive understanding of the entire software lifecycle.
+This portfolio reflects a dual-track identity: building full-stack software **and** keeping the infrastructure and security behind it running. As a graduate Information Technology student at the **University of Ghana**, and Digital Systems Officer at Bridge for Impact Hub, this site is built to show both tracks as one coherent profile rather than two separate resumes.
 
 ### Key Features
 
-- **Modern Dark Theme** - Professional UI with teal accent colors and smooth gradients
-- **Fully Responsive** - Optimized for mobile, tablet, and desktop viewports
-- **Accessible Design** - Semantic HTML, ARIA labels, and keyboard navigation support
-- **Interactive Elements** - Hover tooltips, mobile menu toggle, smooth scrolling
-- **No Framework CSS** - Pure CSS with custom variables, flexbox, and grid
-- **Production-Ready** - Structured for maintainability, testing, and CI/CD integration
+- **Dual-Track Navigation** — filter Skills and Projects by Development or Infrastructure & Security
+- **Real Project Portfolio** — RoadRescue, Campus-Mart, StudyBridge, and more, pulled directly from shipped work, not placeholders
+- **Work Experience Timeline** — Bridge for Impact Hub, National Investment Bank, Stix Evolution
+- **Theme** — espresso/warm-amber palette with accessible contrast
+- **Fully Responsive** — tuned for mobile (320px+), tablet, and desktop
+- **Accessible Design** — semantic HTML, ARIA labels, keyboard navigation, custom tooltips (no native `title` attributes)
+- **No CSS Framework** — pure CSS with custom properties, flexbox, and grid
 
 ---
 
 ## Technologies & Tools
 
 ### Frontend Stack
-
-- **React 19.2** - Component-based UI library
-- **React Icons** - Scalable icon library (Feather Icons, Font Awesome)
-- **Pure CSS** - Custom styling without Tailwind or Bootstrap
-- **HTML5** - Semantic markup
+- **React 19.2** — component-based UI library
+- **React Icons** — Feather Icons, Font Awesome
+- **Pure CSS** — custom properties, no Tailwind/Bootstrap
 
 ### Development Tools
-
-- **React Scripts 5.0** - Build tooling and dev server
-- **ESLint** - Code quality and consistency
-- **Web Vitals** - Performance monitoring
+- **React Scripts 5.0** — build tooling and dev server
+- **ESLint** — code quality and consistency
+- **Web Vitals** — performance monitoring
 
 ### Testing & Quality
-
-- **Jest** - Unit testing framework
-- **React Testing Library** - Component testing utilities
-- **User Event** - Interaction testing
+- **Jest** — unit testing framework
+- **React Testing Library** — component testing utilities
+- **User Event** — interaction testing
 
 ---
 
-## Design Philosophy
+## Design System
 
-### Color Palette
-
-- **Background**: Dark gradient (`#0b0d0e` to `#061014`)
-- **Accent**: Teal (`#14b8a6`) - represents security and trust
-- **Text**: Light muted colors for readability
-- **Cards**: Subtle transparency with gradients
+### Color Palette — Espresso & Warm Amber
+- **Background**: Deep warm charcoal espresso (`#0c0a09`)
+- **Panel / Card**: Elevated espresso surfaces (`#14110f` / `#1c1815`)
+- **Accent**: Warm amber/caramel (`#d97706`), with golden highlight (`#f59e0b`)
+- **Text**: Warm pearl/off-white (`#fafaf9`) on warm stone-gray secondary text (`#a8a29e`)
+- All text/accent pairings verified against WCAG AA/AAA contrast minimums
 
 ### Responsive Breakpoints
-
-- **Mobile**: < 820px (collapsible menu)
-- **Tablet**: 820px - 900px
-- **Desktop**: > 900px (full layout)
+- **Mobile**: < 480px
+- **Tablet**: 480px – 820px
+- **Desktop**: > 820px
 
 ### UX Principles
-
-- **Progressive disclosure** - Skill tooltips reveal details on hover
-- **Visual hierarchy** - Clear section headers and spacing
-- **Feedback loops** - Hover states, transitions, and micro-interactions
-- **Accessibility** - Semantic HTML, ARIA labels, keyboard navigation
+- Progressive disclosure — custom tooltips reveal skill details on hover/tap
+- Clear visual hierarchy — distinct type scale across hero, section headers, and body
+- Feedback loops — hover states, transitions, micro-interactions
+- Accessibility-first navigation and interaction patterns
 
 ---
 
 ## Contact
 
-**Handson Ayelgum**
+**Ayelgum Handson**
 
 - Email: [ayelgumhandson001@gmail.com](mailto:ayelgumhandson001@gmail.com)
-- LinkedIn: [Ayelgum Handson](https://linkedin.com/in/ayelson)
-- GitHub: [Ayelgum Handson](https://github.com/Handson-A)
+- LinkedIn: [ayelson](https://linkedin.com/in/ayelson)
+- GitHub: [Handson-A](https://github.com/Handson-A)
 
 ---
 
 ## Acknowledgments
 
-- **University of Ghana** - For foundational knowledge and academic support
-- **React Community** - For excellent documentation and ecosystem
+- **University of Ghana** — foundational academic support
+- **Bridge for Impact Hub** — real-world infrastructure experience
+- **React Community** — documentation and ecosystem
 
 ---
 
-# Future Enhancements
+## Future Enhancements
 
-- [ ] Add blog section for technical articles
+- [ ] Add blog/technical-articles section
 - [ ] Integrate contact form with backend API
-- [ ] Implement dark/light theme toggle
-- [ ] Add animation library (Framer Motion)
-- [ ] Create case studies for each project
+- [ ] Add light theme toggle
+- [ ] Add Framer Motion for richer transitions
+- [ ] Case studies for RoadRescue and Campus-Mart
 
 ---
 
 <div align="center">
 
-### Bridging Development, Security, and Quality Assurance
+### Bridging Software Development and IT Infrastructure
 
 </div>
